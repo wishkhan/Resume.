@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madina Mansoori - Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            height: 3px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-black min-h-screen py-8">
+    <div class="max-w-4xl mx-auto px-4">
+        <!-- Header Section -->
+        <div class="gradient-bg rounded-2xl p-8 mb-8 text-white card-shadow">
+            <div class="text-center">
+                <div class="w-24 h-24 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6 backdrop-blur-sm">
+                    <span class="text-3xl font-bold text-white">MM</span>
+                </div>
+                <h1 class="text-4xl font-bold mb-2">Madina Mansoori</h1>
+                <p class="text-xl text-blue-100 mb-6">Web Developer</p>
+                
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="mailto:hayanaz764@gmail.com" class="flex items-center gap-2 hover:text-blue-200 transition-colors cursor-pointer">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                        <span>hayanaz764@gmail.com</span>
+                    </a>
+                    <a href="tel:+923488790724" class="flex items-center gap-2 hover:text-blue-200 transition-colors cursor-pointer">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                        </svg>
+                        <span>03488790724</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="md:col-span-1 space-y-6">
+                <!-- Education Section -->
+                <div class="bg-white rounded-xl p-6 card-shadow hover-lift">
+                    <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                        </svg>
+                        Education
+                    </h2>
+                    <div class="section-divider mb-4"></div>
+                    <div class="space-y-3">
+                        <div>
+                            <h3 class="font-medium text-gray-800">Mass IT Training</h3>
+                            <p class="text-purple-600 font-medium">Saylani Institute</p>
+                            <p class="text-sm text-gray-600">Web Development Program</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Section -->
+                <div class="bg-white rounded-xl p-6 card-shadow hover-lift">
+                    <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                        </svg>
+                        Skills
+                    </h2>
+                    <div class="section-divider mb-4"></div>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">HTML/CSS</span>
+                            <div class="w-20 bg-gray-200 rounded-full h-2">
+                                <div class="bg-purple-600 h-2 rounded-full w-4/5"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">JavaScript</span>
+                            <div class="w-20 bg-gray-200 rounded-full h-2">
+                                <div class="bg-purple-600 h-2 rounded-full w-3/4"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">React</span>
+                            <div class="w-20 bg-gray-200 rounded-full h-2">
+                                <div class="bg-purple-600 h-2 rounded-full w-3/5"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Web Design</span>
+                            <div class="w-20 bg-gray-200 rounded-full h-2">
+                                <div class="bg-purple-600 h-2 rounded-full w-4/5"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="md:col-span-2 space-y-6">
+                <!-- About Section -->
+                <div class="bg-white rounded-xl p-6 card-shadow hover-lift">
+                    <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path>
+                        </svg>
+                        About Me
+                    </h2>
+                    <div class="section-divider mb-4"></div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Passionate web developer with hands-on experience in creating modern, responsive web applications. 
+                        Currently expanding my skills through Saylani Mass IT Training program, focusing on full-stack 
+                        development and modern web technologies. Eager to contribute to innovative projects and grow in 
+                        the tech industry.
+                    </p>
+                </div>
+
+                <!-- Projects Section -->
+                <div class="bg-white rounded-xl p-6 card-shadow hover-lift">
+                    <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center gap-2">
+                        <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h4a1 1 0 010 2H6.414l2.293 2.293a1 1 0 01-1.414 1.414L5 6.414V8a1 1 0 01-2 0V4zm9 1a1 1 0 010-2h4a1 1 0 011 1v4a1 1 0 01-2 0V6.414l-2.293 2.293a1 1 0 11-1.414-1.414L13.586 5H12zm-9 7a1 1 0 012 0v1.586l2.293-2.293a1 1 0 111.414 1.414L6.414 15H8a1 1 0 010 2H4a1 1 0 01-1-1v-4zm13-1a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 010-2h1.586l-2.293-2.293a1 1 0 111.414-1.414L15.586 13H14a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+                        </svg>
+                        Projects
+                    </h2>
+                    <div class="section-divider mb-6"></div>
+                    
+                    <div class="space-y-6">
+                        <!-- Project 1 -->
+                        <div class="border border-gray-200 rounded-lg p-5 hover:border-purple-300 transition-colors">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-lg font-medium text-gray-800">Portfolio Website</h3>
+                                <a href="https://wishkhan.github.io/README/" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1 text-purple-600 hover:text-purple-700 text-sm font-medium">
+                                    <span>View Live</span>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <p class="text-gray-600 text-sm mb-3">
+                                A responsive personal portfolio showcasing web development skills and projects. 
+                                Built with modern HTML, CSS, and JavaScript.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">HTML</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">CSS</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 -->
+                        <div class="border border-gray-200 rounded-lg p-5 hover:border-purple-300 transition-colors">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-lg font-medium text-gray-800">E-Commerce Website</h3>
+                                <a href="https://wishkhan.github.io/ecommerce-/" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1 text-purple-600 hover:text-purple-700 text-sm font-medium">
+                                    <span>View Live</span>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <p class="text-gray-600 text-sm mb-3">
+                                A fully functional e-commerce platform with product catalog, shopping cart, and 
+                                responsive design. Features modern UI/UX principles.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">HTML</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">CSS</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">JavaScript</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">Responsive</span>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 -->
+                        <div class="border border-gray-200 rounded-lg p-5 hover:border-purple-300 transition-colors">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-lg font-medium text-gray-800">Chinese Website</h3>
+                                <a href="https://wishkhan.github.io/chinese-web/" target="_blank" rel="noopener noreferrer" 
+                                   class="inline-flex items-center gap-1 text-purple-600 hover:text-purple-700 text-sm font-medium">
+                                    <span>View Live</span>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <p class="text-gray-600 text-sm mb-3">
+                                A culturally-themed website featuring Chinese design elements and content. 
+                                Demonstrates skills in creating visually appealing, themed web experiences.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">HTML</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">CSS</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">Design</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs rounded-full">Cultural Theme</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-8 text-gray-500 text-sm">
+            <p>© 2024 Madina Mansoori. All rights reserved.</p>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9885819697f49077',t:'MTc1OTQyMTgwNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
